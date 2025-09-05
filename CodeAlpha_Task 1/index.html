@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylish Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Stylish Image Gallery</h1>
+
+    <!-- Upload -->
+    <div class="upload-container">
+        <input type="file" id="imageInput" accept="image/*" hidden>
+        <button id="uploadBtn">📸 Upload Image</button>
+    </div>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="gallery-item">
+            <button class="delete-btn">❌</button>
+            <img src="https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?w=800" alt="Mountain lake">
+            <span class="category-badge">Nature</span>
+            <div class="caption-overlay">Mountain lake</div>
+        </div>
+
+        <div class="gallery-item">
+            <button class="delete-btn">❌</button>
+            <img src="https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?w=800" alt="City night">
+            <span class="category-badge">City</span>
+            <div class="caption-overlay">City Night</div>
+        </div>
+
+        <div class="gallery-item">
+            <button class="delete-btn">❌</button>
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=800" alt="Portrait">
+            <span class="category-badge">People</span>
+            <div class="caption-overlay">Portrait</div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="close">&times;</span>
+            <img src="" alt="" class="lightbox-img" id="lightboxImg">
+
+            <!-- Toolbar -->
+            <div class="toolbar">
+                <span id="downloadBtn">⬇️ Download</span>
+                <span id="zoomBtn">🔍 Zoom</span>
+                <span id="shareBtn">📤 Share</span>
+            </div>
+
+            <!-- Navigation -->
+            <button class="nav prev">&#10094;</button>
+            <button class="nav next">&#10095;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
